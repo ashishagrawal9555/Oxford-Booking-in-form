@@ -1,0 +1,7 @@
+/* Hover effect */
+.cart-row:hover {
+    background-color: #f6f6f7;
+    transition: background-color 0.2s ease;
+    border-radius: 6px;
+  }
+  
